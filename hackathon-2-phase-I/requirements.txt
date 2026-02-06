@@ -1,0 +1,5 @@
+# Console Todo Application Requirements
+# No external dependencies - using only built-in Python libraries
+
+# Testing
+pytest>=7.0.0
